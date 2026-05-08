@@ -80,4 +80,4 @@ MIT License - Free to use and modify
 
 ## Author
 
-Created as a simple Python learning project
+RUPAM KUMARI
